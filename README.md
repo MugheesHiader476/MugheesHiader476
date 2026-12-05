@@ -6,7 +6,7 @@ BS Software Engineering student at **FAST–NUCES Islamabad** (expected 2028).
 I build retrieval systems that cite their sources and measure them with evaluation sets, along with
 multi-agent workflows, computer vision models and full-stack apps.
 
-[![Email](https://img.shields.io/badge/Email-i243181%40isb.nu.edu.pk-6C63FF?style=flat-square&logo=gmail&logoColor=white)](mailto:i243181@isb.nu.edu.pk)
+[![Email](https://img.shields.io/badge/Email-i243181%40isb.nu.edu.pk-6C63FF?style=flat-square&logo=gmail&logoColor=white)](mailto:mugheeshiader55@gmail.com)
 
 ## Featured projects
 
